@@ -1,0 +1,16 @@
+# Ignore Eclipse & build files
+.classpath
+.project
+.settings/
+bin/
+build/
+target/
+
+# Ignore Tomcat server stuff
+Servers/
+.work/
+tmp/
+
+# OS files
+Thumbs.db
+.DS_Store
